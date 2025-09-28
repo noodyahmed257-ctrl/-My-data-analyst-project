@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Data Analyst Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    .project {
+      background: #fff;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    a {
+      color: #2980b9;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>👩‍💻 My Data Analyst Portfolio</h1>
+    <p>Welcome to my portfolio! Here you can find my projects and skills in data analysis.</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Hi, I'm [اكتبي اسمك هنا] 👋 <br>
+      I'm passionate about data analysis, visualization, and turning raw data into insights.
+    </p>
+
+    <h2>Skills</h2>
+    <ul>
+      <li>Excel & Power BI</li>
+      <li>SQL for data queries</li>
+      <li>Python (Pandas, NumPy, Matplotlib)</li>
+      <li>Data Visualization & Dashboards</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>📊 Sales Dashboard</h3>
+      <p>Analyzed sales data and built an interactive dashboard in Power BI.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <h3>🛒 Customer Segmentation</h3>
+      <p>Used Python to cluster customers and identify key behaviors.</p>
+      <a href="#">View Project</a>
+    </div>
+
+    <h2>Contact</h2>
+    <p>
+      📧 Email: <a href="mailto:yourname@email.com">yourname@email.com</a> <br>
+      🔗 GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a> <br>
+      💼 LinkedIn: <a href="https://linkedin.com/in/yourusername" target="_blank">linkedin.com/in/yourusername</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 My Data Analyst Portfolio</p>
+  </footer>
+</body>
+</html>
